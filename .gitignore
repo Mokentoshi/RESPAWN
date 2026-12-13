@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.store/
+out/
+.env*
+*.log
+*.tsbuildinfo
+next-env.d.ts
+qa/*
+!qa/.gitkeep
